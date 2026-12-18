@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172e35">
+  <meta name="description" content="游戏研发跨特性专项项目管理实践手册，涵盖规划、协作、体验验证与 AI 辅助。">
+  <title>跨特性专项管理手册</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至正文</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="返回手册首页">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M8 12h10v10H8zM22 8h10v10H22zM22 23h10v10H22z" stroke="currentColor" stroke-width="2.5"/><path d="M18 17h3v-4h2M18 19h3v9h2" stroke="currentColor" stroke-width="2.5"/></svg></span>
+        <span><strong>研发管理手册</strong><small>PRODUCTION FIELD GUIDE</small></span>
+      </a>
+      <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索章节与内容" autocomplete="off" aria-label="搜索章节与内容"><kbd>/</kbd></div>
+      <div class="nav-caption">手册目录</div>
+      <nav id="navigation" aria-label="章节目录"></nav>
+      <div class="side-footer">游戏研发 · 专项实践</div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><button id="menu" aria-label="展开目录" aria-expanded="false">☰</button><span id="breadcrumb">手册首页</span><a id="repo-link" href="https://github.com/millenwang/cross-feature-pm" target="_blank" rel="noopener">GitHub ↗</a></header>
+      <main id="main" tabindex="-1"></main>
+      <footer class="page-footer">跨特性专项管理手册 <span>持续迭代的实践记录</span></footer>
+    </div>
+  </div>
+</body>
+</html>
