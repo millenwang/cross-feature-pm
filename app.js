@@ -17,7 +17,7 @@ function renderNav(id) {
   ).join("");
 }
 function home() {
-  return '<section class="hero"><div class="eyebrow">Game Production · Field Guide</div><h1>跨特性专项管理手册</h1><p>从目标规划、跨特性协作到体验验证与上线复盘，整理游戏研发专项的管理方法与实践模板。</p><div class="hero-actions">' + link("overview","开始阅读 →","button") + link("collaboration","查看协作机制 →","button") + '</div></section>' +
+  return '<section class="hero"><div class="eyebrow">Game Production · Field Guide</div><h1>研发管理手册</h1><p>从目标规划、跨特性协作到体验验证与上线复盘，整理游戏研发专项的管理方法与实践模板。</p><div class="hero-actions">' + link("overview","开始阅读 →","button") + link("collaboration","查看协作机制 →","button") + '</div></section>' +
     '<section class="section"><div class="section-head"><h2>管理主线</h2><small>八个阶段</small></div><div class="steps">' +
     ["目标规划","版本拆解","资源评估","集成研发","体验验证","迭代决策","上线验收","效果复盘"].map(s => '<span class="step">' + s + '</span>').join("") + '</div></section>' +
     '<section class="section"><div class="section-head"><h2>章节目录</h2><small>' + chapters.length + ' 个主题</small></div><div class="grid">' +
@@ -46,7 +46,7 @@ function render() {
   search.value = "";
   renderNav(chapter ? id : "home");
   crumb.textContent = chapter ? "手册 / " + chapter.title : "手册首页";
-  document.title = chapter ? chapter.title + " · 跨特性专项管理手册" : "跨特性专项管理手册";
+  document.title = chapter ? chapter.title + " · 研发管理手册" : "研发管理手册";
   if (!chapter) main.innerHTML = home();
   else {
     main.innerHTML = '<div class="chapter-head"><div class="eyebrow">Chapter ' + number(index) + '</div><h1>' + escapeHtml(chapter.title) + '</h1><p>' + escapeHtml(chapter.summary) + '</p></div>' +
