@@ -17,9 +17,9 @@ function renderNav(id) {
   ).join("");
 }
 function home() {
-  return '<section class="hero"><div class="eyebrow">Game Production · Field Guide</div><h1>研发管理手册</h1><p>从目标规划、跨特性协作到体验验证与上线复盘，整理游戏研发专项的管理方法与实践模板。</p><div class="hero-actions">' + link("overview","开始阅读 →","button") + link("collaboration","查看协作机制 →","button") + '</div></section>' +
-    '<section class="section"><div class="section-head"><h2>管理主线</h2><small>八个阶段</small></div><div class="steps">' +
-    ["目标规划","版本拆解","资源评估","集成研发","体验验证","迭代决策","上线验收","效果复盘"].map(s => '<span class="step">' + s + '</span>').join("") + '</div></section>' +
+  return '<section class="hero"><div class="eyebrow">Game Production · Field Guide</div><h1>研发管理手册</h1><p>从项目立项、计划执行、资源协调到质量发布与复盘，整理游戏研发项目的管理方法与实践模板。</p><div class="hero-actions">' + link("overview","开始阅读 →","button") + link("execution","查看执行管理 →","button") + '</div></section>' +
+    '<section class="section"><div class="section-head"><h2>管理主线</h2><small>项目生命周期</small></div><div class="steps">' +
+    ["立项与目标","范围与计划","资源与执行","集成与验证","发布与运营","复盘改进"].map(s => '<span class="step">' + s + '</span>').join("") + '</div></section>' +
     '<section class="section"><div class="section-head"><h2>章节目录</h2><small>' + chapters.length + ' 个主题</small></div><div class="grid">' +
     chapters.map((c,i) => '<a class="card" href="#' + c.id + '"><span class="tag">CHAPTER ' + number(i) + '</span><h3>' + escapeHtml(c.title) + '</h3><p>' + escapeHtml(c.summary) + '</p><span class="arrow">阅读章节 →</span></a>').join("") + '</div></section>' +
     '<div class="note">文中 PVE 场景为通用示例。具体流程、指标和决策权限需结合团队实际确认。</div>';
