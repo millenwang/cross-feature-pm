@@ -34,6 +34,9 @@ function sectionHtml(s) {
       rows.map(row => '<tr>' + row.map(v => '<td>' + escapeHtml(v) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div>';
   }
   if (s.note) html += '<div class="note">' + escapeHtml(s.note) + '</div>';
+  if (s.sources) html += '<p class="sources">延伸阅读　' + s.sources.filter(v => v.url.startsWith("https://")).map(v =>
+    '<a href="' + escapeHtml(v.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(v.title) + ' ↗</a>'
+  ).join(" · ") + '</p>';
   return html + '</section>';
 }
 function render() {

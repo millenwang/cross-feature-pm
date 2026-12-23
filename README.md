@@ -8,7 +8,8 @@
 
 ## 更新内容
 
-- `content.js` 保存章节和正文，可添加章节对象。
+- `content.js` 保存基础章节和正文。
+- `extended.js` 保存扩展章节及已有章节的补充内容。
 - `styles.css` 控制视觉样式。
 - `app.js` 负责导航、搜索和章节展示。
 - 修改后提交并推送到 `main`，GitHub Actions 会自动发布到 GitHub Pages。
